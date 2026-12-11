@@ -31,6 +31,6 @@ public class MainMenu : MonoBehaviour
 
     private void Refresh()
     {
-        if (participantLabel != null) participantLabel.text = Session.ParticipantId;
+        if (participantLabel != null) participantLabel.text = Session.Participant;
     }
 }

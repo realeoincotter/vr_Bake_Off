@@ -3624,7 +3624,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 281b2c8e61384a7409b6cd1f746c2a3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrialManager
-  socket: {fileID: 0}
+  socket: {fileID: 1594440105}
   cubes:
   - {fileID: 217003207}
   - {fileID: 1557222728}
@@ -3638,7 +3638,7 @@ MonoBehaviour:
   targetMaterial: {fileID: 2100000, guid: 4818e0aa10d95cc46b4065662f70e36a, type: 2}
   distractorMaterial: {fileID: 2100000, guid: 53032f6f0eccab24490c98a5a4ac5a8a, type: 2}
   endPanel: {fileID: 676619224}
-  variant: A
+  variant: B
   trialsPerBlock: 10
   menuScene: MainMenu
 --- !u!4 &1640514111
